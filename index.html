@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 萬用卡請領說明與流程｜亞東紀念醫院公關室</title>
+<meta name="description" content="亞東紀念醫院 2027 萬用卡請領說明：每套 25 元，科部基金扣款或院成本支付，領取地點亞東會館 B2 公關室。">
+<style>
+  :root{
+    /* 指定配色：#599BB9 主色 / #739884 深色 / #A4A0D3 輔色 / #F3F9F8 淺底 / #AFAFAF 灰 */
+    --blue:#599BB9;
+    --green:#2f6580;        /* 主色加深（文字、標題、按鈕，對比度足夠） */
+    --green-dark:#1f4458;
+    --olive:#739884;        /* 深色 sage */
+    --sage-dark:#4f7562;
+    --olive-soft:#A4A0D3;   /* 輔色 lavender */
+    --lav-dark:#575292;
+    --cream:#F3F9F8;        /* 淺底 */
+    --cream-2:#f8fcfb;
+    --teal:#599BB9;
+    --gray:#AFAFAF;
+    --ink:#1c2b33;
+    --muted:#55666d;
+    --line:#d9e5e3;
+    --card:#ffffff;
+    --radius:22px;
+    --shadow:0 10px 30px -12px rgba(31,68,88,.28);
+    --font:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Heiti TC",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;font-family:var(--font);color:var(--ink);line-height:1.75;font-size:17px;
+    background:
+      radial-gradient(900px 500px at 100% -5%, rgba(164,160,211,.32), transparent 60%),
+      radial-gradient(800px 600px at -10% 20%, rgba(89,155,185,.18), transparent 60%),
+      #F3F9F8;
+    -webkit-font-smoothing:antialiased;
+  }
+  /* 圖片防複製／下載：不可選取、不可拖曳、不可長按存圖、不接收右鍵 */
+  img{
+    max-width:100%;display:block;
+    -webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;
+    pointer-events:none
+  }
+  a{color:var(--green)}
+  .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+
+  /* ───── Top bar ───── */
+  .topbar{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}
+  .topbar img{height:38px;width:auto}
+  .topbar nav{display:flex;gap:6px;flex-wrap:wrap}
+  .topbar nav a{
+    text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;
+    padding:6px 14px;border-radius:999px;transition:.2s
+  }
+  .topbar nav a:hover{background:var(--cream);color:var(--green-dark)}
+
+  /* ───── Hero ───── */
+  .hero{padding:56px 0 24px}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--green);color:#fff;font-weight:700;font-size:14px;letter-spacing:.12em;
+    padding:6px 16px;border-radius:999px
+  }
+  .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--olive-soft)}
+  h1{
+    font-size:clamp(34px,5.4vw,58px);line-height:1.2;margin:18px 0 14px;font-weight:900;letter-spacing:.02em;
+    color:var(--green-dark)
+  }
+  h1 em{font-style:normal;color:var(--blue);position:relative;white-space:nowrap}
+  h1 em::after{
+    content:"";position:absolute;left:0;right:0;bottom:.08em;height:.28em;
+    background:var(--olive-soft);opacity:.45;z-index:-1;border-radius:6px
+  }
+  .lead{font-size:20px;color:var(--muted);max-width:30em;margin:0 0 30px;line-height:1.85}
+  .cta{
+    display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+    background:var(--green);color:#fff;font-weight:900;font-size:18px;
+    padding:13px 30px;border-radius:999px;box-shadow:0 12px 22px -12px rgba(31,68,88,.7);transition:.2s
+  }
+  .cta:hover{transform:translateY(-3px);background:var(--green-dark)}
+  .cta:focus-visible{outline:3px solid var(--olive-soft);outline-offset:3px}
+
+  .hero-art{position:relative;min-height:420px;display:grid;place-items:center}
+  .hero-art .blob{
+    position:absolute;inset:8% 6% 4% 6%;border-radius:56% 44% 52% 48% / 50% 54% 46% 50%;
+    background:
+      radial-gradient(circle at 28% 22%,rgba(255,255,255,.85) 0 9%,transparent 28%),
+      linear-gradient(165deg,#ddd8f7 0%,#c4e2ee 52%,#d3ede2 100%);
+    box-shadow:inset 0 -14px 30px -12px rgba(89,155,185,.28)
+  }
+  .hero-art .blob::before{      /* 蜜桃色小圓，呼應芽芽的腮紅 */
+    content:"";position:absolute;right:-5%;bottom:10%;width:26%;aspect-ratio:1;border-radius:50%;
+    background:#fcdccf
+  }
+  .hero-art .blob::after{       /* 點點圓框 */
+    content:"";position:absolute;inset:-14px;border-radius:inherit;
+    border:3px dotted #A4A0D3;opacity:.7
+  }
+  .hero-art .sp{position:absolute;width:26px;height:26px;fill:#fff;filter:drop-shadow(0 2px 4px rgba(89,155,185,.5));animation:twinkle 2.8s ease-in-out infinite}
+  .hero-art .sp.s1{right:5%;top:14%;width:30px;height:30px;fill:#b7b2e6}
+  .hero-art .sp.s2{left:6%;bottom:22%;width:20px;height:20px;fill:#A4A0D3;animation-delay:.8s}
+  .hero-art .sp.s3{right:2%;bottom:4%;width:18px;height:18px;fill:#fbc9b8;animation-delay:1.5s}
+  .hero-art .sp.s4{left:20%;top:3%;width:16px;height:16px;fill:#599BB9;animation-delay:2.1s}
+  @keyframes twinkle{50%{transform:scale(.6) rotate(20deg);opacity:.6}}
+  .hero-art img.mascot{position:relative;width:min(320px,66%);height:auto;filter:drop-shadow(0 18px 18px rgba(31,68,88,.28));animation:float 4.5s ease-in-out infinite}
+  .bubble{
+    position:absolute;top:2%;left:-2%;background:#fff;border-radius:26px;
+    padding:10px 20px 11px;font-weight:900;font-size:18px;line-height:1.4;color:var(--green-dark);
+    box-shadow:0 10px 22px -10px rgba(31,68,88,.45),0 0 0 4px rgba(255,255,255,.55);
+    transform:rotate(-4deg);animation:bob 3.2s ease-in-out infinite;z-index:2
+  }
+  .bubble small{display:block;font-size:14px;font-weight:700;color:#d77c62}
+  .bubble::after{               /* 對話框小尾巴 */
+    content:"";position:absolute;left:62%;bottom:-13px;width:0;height:0;
+    border:11px solid transparent;border-top-color:#fff;border-bottom:0;transform:rotate(-14deg)
+  }
+  @keyframes bob{50%{transform:rotate(-4deg) translateY(-6px)}}
+  @keyframes float{50%{transform:translateY(-10px)}}
+
+  /* ───── Sections ───── */
+  section{padding:48px 0}
+  .sec-head{display:flex;align-items:flex-end;gap:14px;margin-bottom:26px;flex-wrap:wrap}
+  .sec-head .no{
+    font-size:14px;font-weight:800;color:#fff;background:var(--sage-dark);
+    width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none
+  }
+  .sec-head h2{margin:0;font-size:clamp(24px,3.4vw,32px);font-weight:900;color:var(--green-dark);line-height:1.3}
+  .sec-head p{margin:0;color:var(--muted);flex-basis:100%}
+
+  /* highlights */
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .fact{
+    background:var(--card);border-radius:var(--radius);padding:24px 24px 22px;
+    box-shadow:var(--shadow);border:1px solid var(--line);position:relative;overflow:hidden
+  }
+  .fact{--m:#7a74c0}
+  .fact:nth-child(2){--m:var(--green)}
+  .fact:nth-child(3){--m:#4f7562}
+  .fact::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--m)}
+  .fact h3{margin:0 0 8px;font-size:21px;font-weight:900;color:var(--m)}
+  .fact p{margin:0;color:var(--muted);font-size:16px}
+  .fact p strong{color:var(--ink)}
+
+  /* flow */
+  .paths{display:grid;grid-template-columns:1fr 1fr;gap:24px;position:relative}
+  .path{
+    background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+    border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column
+  }
+  .path-head{padding:20px 26px;color:#fff;display:flex;align-items:center;gap:14px}
+  .path.a .path-head{background:linear-gradient(120deg,var(--green),#4a86a5)}
+  .path.b .path-head{background:linear-gradient(120deg,var(--sage-dark),#739884)}
+  .path-head h3{margin:0;font-size:22px;line-height:1.3}
+  .path-head small{display:block;font-size:14px;opacity:.92;font-weight:500}
+  .path-body{padding:26px 26px 22px;flex:1}
+  .note{
+    background:#f4f3fb;border:1px dashed #A4A0D3;border-radius:14px;
+    padding:14px 18px;font-size:17px;line-height:1.7;margin:0 0 22px;color:#3f3b78
+  }
+  .note b{font-weight:900;background:linear-gradient(transparent 58%,rgba(164,160,211,.5) 58%)}
+  ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+  ol.steps>li{
+    counter-increment:s;position:relative;padding:0 0 22px 56px;min-height:44px
+  }
+  ol.steps>li:last-child{padding-bottom:4px}
+  ol.steps>li::before{
+    content:counter(s);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;
+    background:var(--cream);border:2px solid var(--olive);color:var(--green-dark);
+    font-weight:900;font-size:18px;display:grid;place-items:center;z-index:1
+  }
+  ol.steps>li::after{
+    content:"";position:absolute;left:19px;top:42px;bottom:2px;width:2px;background:var(--line)
+  }
+  ol.steps>li:last-child::after{display:none}
+  ol.steps h4{margin:0 0 2px;font-size:18px;line-height:1.5;padding-top:6px}
+  ol.steps p{margin:2px 0 0;color:var(--muted);font-size:15.5px}
+
+  /* ───── 簽呈填寫範例（表單樣式） ───── */
+  .form{
+    margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:18px;
+    overflow:hidden;box-shadow:0 12px 26px -16px rgba(31,68,88,.45)
+  }
+  .form-bar{
+    display:flex;align-items:center;gap:6px;padding:10px 16px;
+    background:linear-gradient(120deg,#e8f1f4,#F3F9F8);border-bottom:1px solid var(--line);
+    font-size:13.5px;font-weight:700;color:var(--green)
+  }
+  .form-bar i{width:10px;height:10px;border-radius:50%;background:var(--gray);opacity:.55}
+  .form-bar i:nth-child(1){background:var(--olive-soft);opacity:1}
+  .form-bar i:nth-child(2){background:var(--blue);opacity:1}
+  .form-bar i:nth-child(3){background:var(--olive);opacity:1}
+  .form-bar span{margin-left:8px}
+  .form-body{padding:6px 18px 8px}
+  .field{padding:10px 0;border-bottom:1px dashed var(--line)}
+  .field:last-child{border-bottom:0}
+  .field label{
+    display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:800;letter-spacing:.06em;
+    color:var(--muted);margin-bottom:6px
+  }
+  .field label::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--blue)}
+  .input{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    border:1.5px solid var(--blue);background:#f4fafc;border-radius:12px;padding:9px 14px;
+    font-weight:800;color:var(--green-dark);font-size:17px
+  }
+  .input svg{width:16px;height:16px;flex:none;stroke:var(--blue)}
+  .checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .checks li{
+    display:flex;align-items:center;gap:9px;background:#f3f6f6;border-radius:12px;
+    padding:8px 12px;font-weight:700;font-size:15.5px;white-space:nowrap
+  }
+  .checks li.hl{grid-column:1/-1}
+  .checks li svg{width:22px;height:22px;flex:none;border-radius:50%;background:var(--olive);padding:4px;stroke:#fff}
+  .checks li.hl{background:#ebeaf7;box-shadow:inset 0 0 0 1.5px var(--olive-soft);color:#3f3b78}
+  .checks li.hl svg{background:#6e69b4}
+  .people{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .person{
+    display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;
+    background:#f3f6f6;border-radius:14px;padding:8px 4px 8px;font-weight:800;font-size:15.5px
+  }
+  .person i{
+    font-style:normal;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+    color:#fff;font-weight:900;font-size:16px
+  }
+  .person:nth-child(1) i{background:var(--green)}
+  .person:nth-child(2) i{background:var(--sage-dark)}
+  .person:nth-child(3) i{background:#6e69b4}
+
+  /* ───── QR 掃描卡 ───── */
+  .qr-card{
+    margin-top:12px;display:grid;grid-template-columns:1fr;justify-items:center;text-align:center;gap:18px;
+    padding:42px 20px 38px;border-radius:20px;color:#fff;position:relative;overflow:hidden;
+    background:linear-gradient(135deg,var(--green-dark),var(--green) 55%,#4a86a5)
+  }
+  .qr-card::after{
+    content:"";position:absolute;right:-50px;top:-60px;width:180px;height:180px;border-radius:50%;
+    border:24px solid rgba(255,255,255,.07)
+  }
+  .qr-frame{
+    position:relative;border:0;padding:3px;background:#fff;border-radius:16px;cursor:zoom-in;
+    width:min(244px,66vw);aspect-ratio:1;flex:none;box-shadow:0 12px 24px -10px rgba(0,0,0,.55);z-index:1;
+    transition:transform .2s
+  }
+  .qr-frame:hover{transform:scale(1.03)}
+  .qr-frame:focus-visible{outline:3px solid var(--olive-soft);outline-offset:3px}
+  .qr-frame img{width:100%;height:100%;border-radius:6px}
+  .qr-frame::before,.qr-frame::after{
+    content:"";position:absolute;width:22px;height:22px;border:4px solid var(--blue);pointer-events:none
+  }
+  .qr-frame::before{left:-6px;top:-6px;border-right:0;border-bottom:0;border-radius:10px 0 0 0}
+  .qr-frame::after{right:-6px;bottom:-6px;border-left:0;border-top:0;border-radius:0 0 10px 0}
+  .qr-frame .zoom{
+    position:absolute;right:-8px;top:-8px;background:var(--olive-soft);color:#2a2660;
+    font-size:12px;font-weight:800;padding:2px 10px;border-radius:999px;box-shadow:0 4px 10px -4px rgba(0,0,0,.5)
+  }
+  .qr-info{position:relative;z-index:1}
+  .qr-info .pill{
+    display:inline-block;background:rgba(255,255,255,.18);border-radius:999px;padding:2px 12px;
+    font-size:13.5px;font-weight:700;letter-spacing:.05em
+  }
+  .qr-info h5{margin:8px 0 2px;font-size:21px;line-height:1.35;font-weight:900}
+  .qr-info .unit{
+    display:inline-block;margin-top:4px;background:#fff;color:var(--green-dark);font-weight:800;
+    border-radius:10px;padding:2px 12px;font-size:15.5px;white-space:nowrap
+  }
+  .qr-info small{display:block;margin-top:10px;opacity:.85;font-size:13.5px}
+  /* 內文連結：底線＋色塊＋箭頭，讓人知道可以點 */
+  a.formlink{
+    display:inline-flex;align-items:center;gap:3px;color:var(--green);font-weight:900;
+    background:#e3f0f6;border-radius:8px;padding:0 8px;
+    text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--blue);
+    transition:.2s
+  }
+  a.formlink svg{width:15px;height:15px;flex:none}
+  a.formlink:hover{background:var(--green);color:#fff;text-decoration-color:#fff}
+  a.formlink:focus-visible{outline:3px solid var(--olive-soft);outline-offset:2px}
+  /* 成本單位標籤 + 複製連結（同一行、同款白色小標籤） */
+  a.qrlink{
+    display:inline-flex;align-items:center;gap:6px;color:#fff;text-decoration:underline;
+    text-decoration-thickness:2px;text-underline-offset:6px;text-decoration-color:rgba(255,255,255,.75);
+    background:rgba(255,255,255,.15);border-radius:12px;padding:4px 14px;transition:.2s
+  }
+  a.qrlink svg{width:18px;height:18px;flex:none}
+  a.qrlink:hover{background:#fff;color:var(--green-dark);text-decoration-color:var(--green-dark)}
+  a.qrlink:focus-visible{outline:3px solid var(--olive-soft);outline-offset:3px}
+  .qr-frame.static{cursor:default}
+  .qr-frame.static:hover{transform:none}
+  /* QR 放大視窗：與卡片同款版面配色 */
+  dialog.qrbig{padding:0;background:transparent;border-radius:24px;max-width:min(440px,94vw);overflow:visible;box-shadow:none}
+  dialog.qrbig .qr-card{margin:0;padding:38px 24px 28px;gap:20px;box-shadow:0 30px 70px -20px rgba(0,0,0,.6)}
+  dialog.qrbig .qr-frame{width:min(310px,70vw)}
+  dialog.qrbig .qr-info h5{font-size:24px}
+  dialog.qrbig form{margin-top:14px}
+  dialog.qrbig button[type=submit],dialog.qrbig form button{background:#fff;color:var(--green-dark)}
+
+  .path{scroll-margin-top:90px}
+  .path-head .who{
+    margin-left:auto;font-weight:900;font-size:16px;padding:5px 18px;border-radius:999px;white-space:nowrap;
+    box-shadow:0 4px 10px -6px rgba(0,0,0,.4)
+  }
+  .path.a .who{background:#d6eaf3;color:#1f4458}
+  .path.b .who{background:#dcece3;color:#2f5442}
+
+  /* 簽呈填寫重點（精簡欄位） */
+  .spec{margin:10px 0 0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+  .spec .row{
+    display:grid;grid-template-columns:5.2em 1fr;gap:10px;align-items:center;
+    padding:14px 16px;border-bottom:1px dashed var(--line)
+  }
+  .spec .row:last-child{border-bottom:0}
+  .spec dt{color:var(--muted);font-weight:700;font-size:15px}
+  .spec dd{margin:0;font-weight:800;color:var(--green-dark);font-size:16.5px}
+  .spec .row.hl{background:#ebeaf7}
+  .spec .row.hl dd{color:#3f3b78}
+  .spec .chip{
+    display:inline-block;background:#eef6f5;border-radius:999px;padding:0 12px;margin:2px 4px 2px 0;
+    font-size:15.5px;font-weight:700
+  }
+  .chief{
+    display:flex;align-items:center;gap:12px;border-radius:14px;padding:8px 14px;
+    background:linear-gradient(120deg,#ebeaf7,#f4fafc);border:1.5px solid var(--olive-soft)
+  }
+  .chief i{
+    font-style:normal;flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;
+    background:#6e69b4;color:#fff;font-weight:900;font-size:18px
+  }
+  .chief b{display:block;font-size:18px;color:#3f3b78;line-height:1.3}
+  .chief small{color:var(--muted);font-size:14px}
+  .callout{
+    display:flex;gap:10px;align-items:flex-start;margin-top:14px;position:relative;z-index:1;
+    background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.45);border-radius:14px;
+    padding:10px 14px;font-weight:700
+  }
+
+  /* merge arrow + pickup */
+  .merge{display:flex;justify-content:center;margin:6px 0}
+  .merge svg{width:70px;height:46px}
+  .pickup{
+    background:linear-gradient(120deg,var(--green-dark),var(--green) 58%,#4a86a5);color:#fff;
+    border-radius:calc(var(--radius) + 6px);padding:30px 34px;box-shadow:var(--shadow);
+    display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;position:relative;overflow:hidden
+  }
+  .pickup::after{
+    content:"";position:absolute;right:-60px;bottom:-80px;width:260px;height:260px;border-radius:50%;
+    border:30px solid rgba(255,255,255,.07)
+  }
+  .pickup h3{margin:0 0 8px;font-size:clamp(22px,4.6vw,26px);line-height:1.35;text-wrap:balance}
+  .pickup p{margin:0;opacity:.95}
+  .pickup .where{font-size:20px;font-weight:800;margin:10px 0}
+  .pickup .where span{background:rgba(255,255,255,.18);border-radius:10px;padding:2px 12px;margin-right:6px;white-space:nowrap}
+  .tel{
+    background:#fff;color:var(--ink);border-radius:20px;padding:18px 22px;position:relative;z-index:1
+  }
+  .tel small{display:block;color:var(--muted);font-weight:600;font-size:14.5px}
+  .tel .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+  .tel .ext{
+    font:inherit;display:inline-flex;align-items:baseline;gap:6px;cursor:pointer;
+    background:var(--cream);border:2px solid transparent;border-radius:14px;padding:6px 16px;color:var(--green-dark);
+    transition:.2s
+  }
+  .tel .ext:hover{border-color:var(--olive)}
+  .tel .ext span{font-size:13px;color:var(--muted);font-weight:600}
+  .tel .ext b{font-size:40px;line-height:1.2;font-weight:900;letter-spacing:.04em}
+  .tel .ext.ok{background:#dff0ea;border-color:var(--olive)}
+  .tel .hint{margin-top:10px;font-size:14px;color:var(--muted)}
+
+  /* reminders */
+  .remind{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .remind .item{
+    display:flex;gap:16px;align-items:center;background:var(--card);border-radius:var(--radius);
+    border:1px solid var(--line);padding:22px;box-shadow:var(--shadow)
+  }
+  .remind .badge{
+    flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:24px;background:var(--cream)
+  }
+  .remind .item.no .badge{background:#ebeaf7}
+  .remind h4{margin:0 0 4px;font-size:18px}
+  .remind p{margin:0;color:var(--ink);font-size:17px;font-weight:600;line-height:1.7}
+
+  /* card gallery */
+  .gallery{display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
+  .gallery figure{margin:0;width:min(270px,44%);min-width:190px;text-align:center}
+  .gallery .paper{
+    display:block;position:relative;padding:0;font:inherit;background:none;cursor:zoom-in;width:100%;
+    border-radius:14px;overflow:hidden;box-shadow:0 18px 32px -16px rgba(31,68,88,.5);
+    border:1px solid #fff;transition:transform .25s
+  }
+  .gallery figure:nth-child(1) .paper{transform:rotate(-2.5deg)}
+  .gallery figure:nth-child(2) .paper{transform:rotate(2deg)}
+  .gallery figure:hover .paper{transform:rotate(0) translateY(-4px)}
+  .gallery figcaption{margin-top:14px;font-weight:700;color:var(--green-dark)}
+  .gallery .paper:focus-visible{outline:3px solid var(--olive-soft);outline-offset:4px}
+  .gallery .zoomhint{
+    position:absolute;right:10px;bottom:10px;background:rgba(255,255,255,.92);color:var(--green-dark);
+    font-size:13px;font-weight:800;padding:3px 12px;border-radius:999px;box-shadow:0 4px 10px -4px rgba(0,0,0,.4);
+    opacity:0;transform:translateY(4px);transition:.2s
+  }
+  .gallery .paper:hover .zoomhint,.gallery .paper:focus-visible .zoomhint{opacity:1;transform:none}
+  @media (hover:none){.gallery .zoomhint{opacity:1;transform:none}}
+  dialog.big{max-width:min(760px,94vw);max-height:94vh;overflow:auto;text-align:center}
+  dialog.big img{max-height:78vh;width:auto;margin:0 auto}
+  dialog.big{cursor:zoom-out}
+  dialog.big img[hidden]{display:none}
+  footer{border-top-color:var(--gray)}
+
+  /* footer */
+  footer{margin-top:30px;background:#fff;border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);font-size:15px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  footer img{height:34px;width:auto}
+  footer b{color:var(--ink)}
+
+  /* dialog */
+  dialog{border:0;border-radius:24px;padding:12px;max-width:min(520px,92vw);box-shadow:0 30px 80px rgba(0,0,0,.4)}
+  dialog::backdrop{background:rgba(20,40,20,.55);backdrop-filter:blur(3px)}
+  dialog img{border-radius:16px}
+  dialog form{text-align:center;margin-top:10px}
+  dialog button{font:inherit;font-weight:700;border:0;background:var(--green);color:#fff;padding:8px 28px;border-radius:999px;cursor:pointer}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-art{min-height:340px;order:-1}
+    .facts,.paths,.remind,.pickup{grid-template-columns:1fr}
+    .topbar nav a:nth-child(n+4){display:none}
+  }
+  @media (max-width:520px){
+    body{font-size:16px}
+    .qr-card{grid-template-columns:1fr;justify-items:center;text-align:center}
+    .people{gap:6px}.person{font-size:15px}
+    .pickup{padding:24px 22px}
+    .topbar nav{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .hero-art img.mascot,.bubble,.hero-art .sp{animation:none}
+    .reveal{opacity:1;transform:none;transition:none}
+  }
+  @media print{
+    .topbar,.hero-art .bubble,.merge,dialog{display:none}
+    body{background:#fff;font-size:14px}
+    .reveal{opacity:1;transform:none}
+    section{padding:18px 0;break-inside:avoid}
+    .hero{padding:12px 0}
+    .hero-art{display:none}.hero-grid{grid-template-columns:1fr}
+    .pickup{background:#fff;color:var(--ink);border:2px solid var(--green);box-shadow:none}
+    .pickup .where span{background:var(--cream)}
+    .path,.fact,.item{box-shadow:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <img src="assets/logo.png" alt="亞東紀念醫院 Far Eastern Memorial Hospital">
+    <nav aria-label="頁面導覽">
+      <a href="#price">重點整理</a>
+      <a href="#flow">申請流程</a>
+      <a href="#pickup">領取方式</a>
+      <a href="#remind">注意事項</a>
+      <a href="#samples">卡片樣式</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">公關室公告</span>
+        <h1>2027 <em>萬用卡</em><br>請領說明與流程</h1>
+        <p class="lead">卡片未標示年份及賀詞，可作萬用卡使用，來年仍可繼續使用。請依單位經費來源，選擇申請方式。</p>
+        <a class="cta" href="#flow">查看申請流程 <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="blob"></div>
+        <svg class="sp s1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg>
+        <svg class="sp s2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg>
+        <svg class="sp s3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg>
+        <svg class="sp s4" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg>
+        <img class="mascot" src="assets/mascot.png" alt="亞東吉祥物" width="900" height="1105">
+        <div class="bubble">萬用卡來囉～<small>請領流程看這裡 ♪</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HIGHLIGHTS -->
+  <section id="price" class="reveal">
+    <div class="wrap">
+      <div class="sec-head"><span class="no">1</span><h2>重點整理</h2></div>
+      <div class="facts">
+        <article class="fact">
+          <h3>每套 25 元</h3>
+          <p>含<strong>信封及空白內頁</strong>，由<strong>科部基金直接扣款</strong>，不接受現金付款。</p>
+        </article>
+        <article class="fact">
+          <h3>單位統一申請</h3>
+          <p>個人需求請<strong>併入單位統一購買</strong>，不受理個人訂購。</p>
+        </article>
+        <article class="fact">
+          <h3>可跨年度使用</h3>
+          <p><strong>未標示年份及賀詞</strong>，當年度未使用完，來年仍可繼續使用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section id="flow" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="no">2</span><h2>申請流程</h2>
+        <p>請依單位經費來源，選擇對應的申請方式。</p>
+      </div>
+
+      <div class="paths">
+        <!-- A: 科部基金 -->
+        <article class="path a" id="pathA">
+          <div class="path-head">
+            <div><h3>科部基金支應</h3></div>
+            <span class="who">有科部基金</span>
+          </div>
+          <div class="path-body">
+            <ol class="steps">
+              <li>
+                <h4>填寫申請表單</h4>
+                <p>掃描 QR Code，填寫「<a class="formlink" href="#" target="_blank" rel="noopener" title="點擊開啟表單，可直接在電腦填寫">萬用卡申請<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>」表單。</p>
+                <div class="qr-card">
+                  <button type="button" class="qr-frame" id="qrBtn" aria-label="放大 QR Code">
+                    <img src="assets/qr-final.png" alt="亞東醫院萬用卡申請（成本單位：科部基金）QR Code">
+                    <span class="zoom">放大</span>
+                  </button>
+                  <div class="qr-info">
+                    <h5><a class="qrlink" href="#" target="_blank" rel="noopener">萬用卡申請表單<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></h5>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <h4>經單位主管簽核</h4>
+                <p>表單填寫完成後，送請單位主管簽核。</p>
+              </li>
+            </ol>
+          </div>
+        </article>
+
+        <!-- B: 院成本 -->
+        <article class="path b" id="pathB">
+          <div class="path-head">
+            <div><h3>院成本支應</h3></div>
+            <span class="who">無科部基金</span>
+          </div>
+          <div class="path-body">
+            <p class="note">無科部基金單位，須經 <b>會計處、稽核處及督導副院長</b> 簽核，同意由院成本支付。</p>
+            <ol class="steps">
+              <li>
+                <h4>於電子公文系統建立申請</h4>
+                <p>於電子公文系統，以簽呈申請萬用卡。</p>
+              </li>
+              <li>
+                <h4>依規定填寫簽呈內容</h4>
+                <p>依序填寫以下資訊：</p>
+                <dl class="spec">
+                  <div class="row"><dt>簽呈種類</dt><dd>99_其他</dd></div>
+                  <div class="row"><dt>內容載明</dt><dd>數量（套）、總金額</dd></div>
+                  <div class="row hl"><dt>成本單位</dt><dd>院成本</dd></div>
+                  <div class="row"><dt>會辦單位</dt><dd><span class="chip">會計處</span><span class="chip">稽核處</span><span class="chip">公關室</span></dd></div>
+                  <div class="row hl"><dt>簽核層級</dt><dd>督導副院長</dd></div>
+                </dl>
+              </li>
+            </ol>
+          </div>
+        </article>
+      </div>
+
+      <div class="merge" aria-hidden="true">
+        <svg viewBox="0 0 70 46" fill="none" stroke="#8c9a42" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M35 4v34M20 26l15 14 15-14"/>
+        </svg>
+      </div>
+
+      <!-- PICKUP -->
+      <div class="pickup" id="pickup">
+        <div>
+          <h3>完成申請及簽核後，請由單位派員領取</h3>
+          <p>請於<strong>上班時間</strong>前往：</p>
+          <div class="where"><span>亞東會館 B2</span><span>公關室</span></div>
+          <div class="callout"><span>📞</span><span>領取前請先致電公關室確認，避免同仁公出或不在辦公室。</span></div>
+        </div>
+        <div class="tel">
+          <small>公關室分機（點擊複製）</small>
+          <div class="row">
+            <button type="button" class="ext" data-ext="1141"><span>分機</span><b>1141</b></button>
+            <button type="button" class="ext" data-ext="1637"><span>分機</span><b>1637</b></button>
+          </div>
+          <div class="hint" id="copyHint" aria-live="polite">兩支分機皆可洽詢</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REMIND -->
+  <section id="remind" class="reveal">
+    <div class="wrap">
+      <div class="sec-head"><span class="no">3</span><h2>注意事項</h2></div>
+      <div class="remind">
+        <div class="item no">
+          <div class="badge">🚫</div>
+          <div>
+            <p>個人需求請併入單位統一申請，不受理個人訂購。</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="badge">💰</div>
+          <div>
+            <p>請依單位經費類型，選擇科部基金扣款或院成本支付的申請流程。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAMPLES -->
+  <section id="samples" class="reveal">
+    <div class="wrap">
+      <div class="sec-head"><span class="no">4</span><h2>萬用卡樣式</h2></div>
+      <div class="gallery">
+        <figure>
+          <button type="button" class="paper" data-big="assets/card-cover-lg.jpg" data-alt="萬用卡封面：亞東紀念醫院院景與吉祥物" aria-label="放大查看封面">
+            <img src="assets/card-cover.jpg" alt="萬用卡封面：亞東紀念醫院院景與吉祥物" loading="lazy">
+            <span class="zoomhint">🔍 放大</span>
+          </button>
+          <figcaption>封面</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="paper" data-big="assets/card-inside-lg.jpg" data-alt="萬用卡內頁：空白書寫頁" aria-label="放大查看內頁">
+            <img src="assets/card-inside.jpg" alt="萬用卡內頁：空白書寫頁" loading="lazy">
+            <span class="zoomhint">🔍 放大</span>
+          </button>
+          <figcaption>內頁</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo.png" alt="亞東紀念醫院">
+    <div><b>公關室 敬啟</b>　｜　亞東會館 B2　分機 1141、1637</div>
+  </div>
+</footer>
+
+<dialog id="cardDlg" class="big">
+  <img class="bigimg" src="assets/card-cover-lg.jpg" alt="萬用卡封面：亞東紀念醫院院景與吉祥物" loading="lazy">
+  <img class="bigimg" src="assets/card-inside-lg.jpg" alt="萬用卡內頁：空白書寫頁" loading="lazy" hidden>
+  <form method="dialog"><button>關閉</button></form>
+</dialog>
+
+<dialog id="qrDlg" class="qrbig">
+  <div class="qr-card">
+    <div class="qr-frame static">
+      <img src="assets/qr-final.png" alt="亞東醫院萬用卡申請（成本單位：科部基金）QR Code">
+    </div>
+    <div class="qr-info">
+      <h5><a class="qrlink" href="#" target="_blank" rel="noopener">萬用卡申請表單<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></h5>
+    </div>
+  </div>
+  <form method="dialog"><button>關閉</button></form>
+</dialog>
+
+<script>
+  // 圖片防複製／下載（無法擋住截圖，僅防一般的右鍵另存、拖曳、長按存圖）
+  const imgArea = '.paper,.qr-frame,.hero-art,.topbar,footer,dialog,.gallery,.qr-card';
+  document.addEventListener('contextmenu', e => { if (e.target.closest(imgArea) || e.target.tagName === 'IMG') e.preventDefault(); });
+  document.addEventListener('dragstart', e => { if (e.target.tagName === 'IMG') e.preventDefault(); });
+  document.addEventListener('copy', e => {
+    const sel = document.getSelection();
+    if (sel && sel.rangeCount && sel.getRangeAt(0).cloneContents().querySelector('img')) e.preventDefault();
+  });
+
+  // 捲動淡入
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+  }), {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // 卡片樣式：點擊放大
+  const cardDlg = document.getElementById('cardDlg'), bigs = cardDlg.querySelectorAll('.bigimg');
+  document.querySelectorAll('.gallery .paper').forEach((b, i) => b.addEventListener('click', () => {
+    bigs.forEach((im, k) => im.hidden = k !== i);
+    cardDlg.showModal();
+  }));
+  cardDlg.addEventListener('click', e => { if (e.target === cardDlg || e.target.classList.contains('bigimg')) cardDlg.close(); });
+
+  // 表單連結：把「萬用卡申請（科部基金）」表單網址貼在下面引號內，電腦版按鈕就會出現
+  const FORM_URL = 'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=U88R9oa2FEiwNViQjUkAvnUO33_da2xHqfeJuhsHsCdUOVM3Q0YySENMWThOVDBaU0NYOFBIRUZZMy4u&origin=QRCode';
+  if (FORM_URL){
+    document.querySelectorAll('a.formlink, a.qrlink').forEach(a => a.href = FORM_URL);
+  }
+
+  // QR 放大
+  const dlg = document.getElementById('qrDlg');
+  document.getElementById('qrBtn').addEventListener('click', () => dlg.showModal());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+  // 複製分機
+  const hint = document.getElementById('copyHint');
+  document.querySelectorAll('.ext').forEach(btn => btn.addEventListener('click', async () => {
+    const n = btn.dataset.ext;
+    try { await navigator.clipboard.writeText(n); hint.textContent = '已複製分機 ' + n; }
+    catch { hint.textContent = '公關室分機 ' + n; }
+    btn.classList.add('ok');
+    setTimeout(() => { btn.classList.remove('ok'); hint.textContent = '兩支分機皆可洽詢'; }, 1800);
+  }));
+</script>
+</body>
+</html>
