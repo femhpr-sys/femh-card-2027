@@ -445,6 +445,7 @@
     .reveal{opacity:1;transform:none;transition:none}
   }
   @media print{
+    img,.hero-art,.qr-frame,#samples{display:none!important}
     .topbar,.hero-art .bubble,.merge,dialog{display:none}
     body{background:#fff;font-size:14px}
     .reveal{opacity:1;transform:none}
@@ -680,8 +681,9 @@
 
 <script>
   // 圖片防複製／下載（無法擋住截圖，僅防一般的右鍵另存、拖曳、長按存圖）
-  const imgArea = '.paper,.qr-frame,.hero-art,.topbar,footer,dialog,.gallery,.qr-card';
-  document.addEventListener('contextmenu', e => { if (e.target.closest(imgArea) || e.target.tagName === 'IMG') e.preventDefault(); });
+  document.addEventListener('contextmenu', e => e.preventDefault());
+  // 擋下另存網頁、列印、檢視原始碼的快速鍵
+  document.addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && ['s','p','u'].includes(e.key.toLowerCase())) e.preventDefault(); });
   document.addEventListener('dragstart', e => { if (e.target.tagName === 'IMG') e.preventDefault(); });
   document.addEventListener('copy', e => {
     const sel = document.getSelection();
