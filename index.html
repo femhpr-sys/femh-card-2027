@@ -416,6 +416,30 @@
   footer img{height:34px;width:auto}
   footer b{color:var(--ink)}
 
+  /* 領取完畢公告：最上方橫幅 */
+  .notice{background:#fff3d6;border-bottom:2px solid #e9b949;color:#5a3d00;text-align:center}
+  .notice .wrap{padding:14px 0}
+  .notice strong{display:block;font-size:clamp(18px,2.6vw,23px);font-weight:900;line-height:1.5}
+  .notice p{margin:2px 0 0;font-weight:600;line-height:1.7}
+  .notice a{display:inline-block;margin-top:8px;background:#5a3d00;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:5px 18px;border-radius:999px}
+
+  /* 領取完畢公告：彈跳視窗 */
+  dialog.pop{padding:30px 26px 24px;text-align:center;border-top:8px solid #e9b949}
+  dialog.pop h2{margin:0 0 12px;font-size:22px;font-weight:900;color:#5a3d00;line-height:1.5}
+  dialog.pop p{margin:0 0 8px;font-weight:600;line-height:1.8}
+  dialog.pop form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+  dialog.pop form a{font-weight:700;text-decoration:none;padding:7px 22px;border-radius:999px;border:2px solid var(--green);color:var(--green)}
+
+  /* 各年版卡片 */
+  .years{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}
+  .year h3{margin:0 0 18px;text-align:center;font-size:20px;font-weight:900;color:var(--green-dark)}
+  .year h3 span{display:inline-block;margin-left:8px;font-size:13px;padding:2px 12px;border-radius:999px;background:#e6f2ea;color:var(--sage-dark);vertical-align:2px}
+  .year h3 span.out{background:#eee;color:#666}
+  .year.soldout{grid-column:1/-1}
+  .year .gallery{gap:18px;flex-wrap:nowrap}
+  .year .gallery figure{min-width:0;width:min(240px,48%)}
+  @media (max-width:760px){.years{grid-template-columns:1fr}}
+
   /* dialog */
   dialog{border:0;border-radius:24px;padding:12px;max-width:min(520px,92vw);box-shadow:0 30px 80px rgba(0,0,0,.4)}
   dialog::backdrop{background:rgba(20,40,20,.55);backdrop-filter:blur(3px)}
@@ -473,6 +497,14 @@
   </div>
 </header>
 
+<aside class="notice" aria-label="重要公告">
+  <div class="wrap">
+    <strong>📢 2027 年版萬用卡已全數領取完畢</strong>
+    <p>如仍有領用需求，可改領往年版本，數量有限，領完為止。<br>請於申請前先聯繫公關室，確認庫存數量及可領取款式。</p>
+    <a href="#samples">查看往年版本 ↓</a>
+  </div>
+</aside>
+
 <main>
   <!-- HERO -->
   <div class="hero">
@@ -521,7 +553,7 @@
     <div class="wrap">
       <div class="sec-head">
         <span class="no">2</span><h2>申請流程</h2>
-        <p>請依單位經費來源，選擇對應的申請方式。</p>
+        <p>請依單位經費來源，選擇對應的申請方式。<br><b>2027 年版已領取完畢，請於申請前先聯繫公關室，確認庫存數量及可領取款式。</b></p>
       </div>
 
       <div class="paths">
@@ -633,22 +665,67 @@
   <!-- SAMPLES -->
   <section id="samples" class="reveal">
     <div class="wrap">
-      <div class="sec-head"><span class="no">4</span><h2>萬用卡樣式</h2></div>
-      <div class="gallery">
-        <figure>
-          <button type="button" class="paper" data-big="assets/card-cover-lg.jpg" data-alt="萬用卡封面：亞東紀念醫院院景與吉祥物" aria-label="放大查看封面">
-            <img src="assets/card-cover.jpg" alt="萬用卡封面：亞東紀念醫院院景與吉祥物" loading="lazy">
-            <span class="zoomhint">🔍 放大</span>
-          </button>
-          <figcaption>封面</figcaption>
-        </figure>
-        <figure>
-          <button type="button" class="paper" data-big="assets/card-inside-lg.jpg" data-alt="萬用卡內頁：空白書寫頁" aria-label="放大查看內頁">
-            <img src="assets/card-inside.jpg" alt="萬用卡內頁：空白書寫頁" loading="lazy">
-            <span class="zoomhint">🔍 放大</span>
-          </button>
-          <figcaption>內頁</figcaption>
-        </figure>
+      <div class="sec-head"><span class="no">4</span><h2>萬用卡樣式</h2>
+        <p>往年版本數量有限，領完為止，請先聯繫公關室確認庫存與款式。</p>
+      </div>
+      <div class="years">
+        <div class="year ">
+          <h3>2025 年版 <span>可改領</span></h3>
+          <div class="gallery">
+          <figure>
+            <button type="button" class="paper" aria-label="放大查看 2025 年版 封面">
+              <img src="assets/card-2025-cover.jpg" alt="2025 年版 萬用卡封面" loading="lazy">
+              <span class="zoomhint">🔍 放大</span>
+            </button>
+            <figcaption>封面</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="paper" aria-label="放大查看 2025 年版 內頁">
+              <img src="assets/card-2025-inside.jpg" alt="2025 年版 萬用卡內頁" loading="lazy">
+              <span class="zoomhint">🔍 放大</span>
+            </button>
+            <figcaption>內頁</figcaption>
+          </figure>
+          </div>
+        </div>
+        <div class="year ">
+          <h3>2024 年版 <span>可改領</span></h3>
+          <div class="gallery">
+          <figure>
+            <button type="button" class="paper" aria-label="放大查看 2024 年版 封面">
+              <img src="assets/card-2024-cover.jpg" alt="2024 年版 萬用卡封面" loading="lazy">
+              <span class="zoomhint">🔍 放大</span>
+            </button>
+            <figcaption>封面</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="paper" aria-label="放大查看 2024 年版 內頁">
+              <img src="assets/card-2024-inside.jpg" alt="2024 年版 萬用卡內頁" loading="lazy">
+              <span class="zoomhint">🔍 放大</span>
+            </button>
+            <figcaption>內頁</figcaption>
+          </figure>
+          </div>
+        </div>
+        <div class="year soldout">
+          <h3>2027 年版 <span class="out">已領取完畢</span></h3>
+          <div class="gallery">
+          <figure>
+            <button type="button" class="paper" aria-label="放大查看 2027 年版 封面">
+              <img src="assets/card-cover.jpg" alt="2027 年版 萬用卡封面" loading="lazy">
+              <span class="zoomhint">🔍 放大</span>
+            </button>
+            <figcaption>封面</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="paper" aria-label="放大查看 2027 年版 內頁">
+              <img src="assets/card-inside.jpg" alt="2027 年版 萬用卡內頁" loading="lazy">
+              <span class="zoomhint">🔍 放大</span>
+            </button>
+            <figcaption>內頁</figcaption>
+          </figure>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -662,8 +739,12 @@
 </footer>
 
 <dialog id="cardDlg" class="big">
-  <img class="bigimg" src="assets/card-cover-lg.jpg" alt="萬用卡封面：亞東紀念醫院院景與吉祥物" loading="lazy">
-  <img class="bigimg" src="assets/card-inside-lg.jpg" alt="萬用卡內頁：空白書寫頁" loading="lazy" hidden>
+  <img class="bigimg" src="assets/card-2025-cover-lg.jpg" alt="2025 年版萬用卡封面" loading="lazy">
+  <img class="bigimg" src="assets/card-2025-inside-lg.jpg" alt="2025 年版萬用卡內頁" loading="lazy" hidden>
+  <img class="bigimg" src="assets/card-2024-cover-lg.jpg" alt="2024 年版萬用卡封面" loading="lazy" hidden>
+  <img class="bigimg" src="assets/card-2024-inside-lg.jpg" alt="2024 年版萬用卡內頁" loading="lazy" hidden>
+  <img class="bigimg" src="assets/card-cover-lg.jpg" alt="2027 年版萬用卡封面" loading="lazy" hidden>
+  <img class="bigimg" src="assets/card-inside-lg.jpg" alt="2027 年版萬用卡內頁" loading="lazy" hidden>
   <form method="dialog"><button>關閉</button></form>
 </dialog>
 
@@ -677,6 +758,13 @@
     </div>
   </div>
   <form method="dialog"><button>關閉</button></form>
+</dialog>
+
+<dialog id="noticeDlg" class="pop">
+  <h2>📢 2027 年版萬用卡<br>已全數領取完畢</h2>
+  <p>如仍有領用需求，可改領往年版本，數量有限，領完為止。</p>
+  <p>請於申請前先聯繫公關室，確認庫存數量及可領取款式。</p>
+  <form method="dialog"><a href="#samples">查看往年版本</a><button autofocus>我知道了</button></form>
 </dialog>
 
 <script>
@@ -703,6 +791,13 @@
     cardDlg.showModal();
   }));
   cardDlg.addEventListener('click', e => { if (e.target === cardDlg || e.target.classList.contains('bigimg')) cardDlg.close(); });
+
+  // 領取完畢公告：每次開啟網頁跳一次（同一分頁重新整理不重複跳）
+  const noticeDlg = document.getElementById('noticeDlg');
+  let seen = false;
+  try { seen = sessionStorage.getItem('soldout2027') === '1'; sessionStorage.setItem('soldout2027','1'); } catch {}
+  if (!seen) noticeDlg.showModal();
+  noticeDlg.addEventListener('click', e => { if (e.target === noticeDlg || e.target.tagName === 'A') noticeDlg.close(); });
 
   // 表單連結：把「萬用卡申請（科基金）」表單網址貼在下面引號內，電腦版按鈕就會出現
   const FORM_URL = 'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=U88R9oa2FEiwNViQjUkAvnUO33_da2xHqfeJuhsHsCdUOVM3Q0YySENMWThOVDBaU0NYOFBIRUZZMy4u&origin=QRCode';
